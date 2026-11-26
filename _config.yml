@@ -1,0 +1,7 @@
+title: 霊能者GINの考え方・気づきの語り種
+description: 心の健康は心とカラダの健康 — Din SpeiL
+test-blog: "/あなたの作ったリポジトリ名"
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
